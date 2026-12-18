@@ -52,7 +52,9 @@ def task(taskId, config):
 
 	resultsFileName = "results-{}".format(label);
 	argv = ["--particles={}.hdf".format(resultsFileName),"--nevents","{}".format(config.get("eventsPerProc",100)),
-		"--logfile={}.log".format(resultsFileName),"--tmpdir={}".format(workDir),"@{}".format(designAbsPath),resultsFileName+".dat"];
+		"--logfile={}.log".format(resultsFileName),"--tmpdir={}".format(workDir),
+		"--lattice-size={}".format(config.get("lattice-size", 0.1)),
+		"@{}".format(designAbsPath),resultsFileName+".dat"];
 	if centDet:
 		argv = argv + ["--centDet"]
 		argv = argv[1:]; #omit --particles argument

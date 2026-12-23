@@ -83,7 +83,7 @@ def task(taskId, config):
 		print("{}: Invoke analysis with {}".format(taskIdStr,binning));
 		finalName = "{}/AnalysisResults.root".format(workDir);
 		p1 = Popen([config.get("anaBin","/projappl/project_2003112/hydro/jetscape-analysis-new/main"),"-s",binning,
-			"--pTmin","{}".format(config.get("pTmin",0.2)),"--pTmax","{}".format(config.get("pTmax",5.0)),
+			"--pTmin","{}".format(config.get("pTmin",0.2)),"--pTmax","{}".format(config.get("pTmax",5.0)), "--deltaEta","{}".format(config.get("deltaEta",0.0)),
 			"--absEtaMin","{}".format(config.get("absEtaMin",0.4)), "--absEtaMax","{}".format(config.get("absEtaMax",0.8)), "--absEtaMaxVnPt","{}".format(config.get("absEtaMaxVnPt",0.8)),"--addObs","\"{}\"".format(config.get("addObs","sc ac spc")),
 			"--forwardCent", "1" if useForward else "0",
 			"--binning", "{}".format(config.get("binningMode", "PbPb_cent")),

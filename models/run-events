@@ -194,7 +194,7 @@ parser.add_argument(
     help='trento nucleon width [fm] (default: %(default)s fm)'
 )
 parser.add_argument(
-    '--constit-width-min', type=float, default=.1, metavar='FLOAT',
+    '--constit-width-min', type=float, default=.2, metavar='FLOAT',
     help='minimum trento consituent width [fm] (default: %(default)s fm)'
 )
 parser.add_argument(

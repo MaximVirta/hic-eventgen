@@ -1,0 +1,21 @@
+{
+	"modelBinDir":"/scratch/project_2003112/hydro/hic-eventgen/build/bin",
+	"anaBin":"/projappl/project_2003112/hydro_analyses/XeXe_analysis/main_reduced",
+	"designDir":"/projappl/project_2003155/hydro_running/design_AuAu_UU_BA/",
+	"outputDir":"/scratch/project_2003155/AuAuUUBA/centdet",
+	"binningMode":"UU_cent",
+	"binning":"/projappl/project_2003112/hydro_analyses/XeXe_analysis/src/dependencies/AuAuUU_BA_cents.csv",
+	"forward":true,
+	"forwardBinning":"/projappl/project_2003112/hydro_analyses/XeXe_analysis/src/dependencies/AuAuUU_BA_forward_cents.csv",
+	"centDet":true,
+	"eventsPerProc":20,
+	"pTmin":0.2,
+	"pTmax":3.0,
+	"absEtaMaxVnPt":2.0,
+	"absEtaMax":2.0,
+	"absEtaMin":0.4,
+	"addObs":"",
+	"cpuCount":384,
+	"taskId":0,
+	"bmax":5.5
+}

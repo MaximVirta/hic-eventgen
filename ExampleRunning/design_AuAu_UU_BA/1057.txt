@@ -1,0 +1,6 @@
+trento-args = Au3 Au3 --cross-section 4.2 --normalization 3.8059637241158653 --reduced-thickness -0.126753805915359 --thickness-exponent 1.451949041401968 --fluctuation 1.0219058329744868 --nucleon-min-dist 0.0 --beta2-mean 0.3919284637691452 --y-mean 0.7959461374938797 --beta3 0.1749756504134276 --beta4 0.0 --a0 0.5755299084424041 --constit-number 3
+nucleon-width = 0.7125329334388955
+chi-struct = 0.784240112968255
+tau-fs = 0.5403736925626875
+hydro-args = etas_hrg=0.135 etas_min=0.1578 etas_slope=0.3426 etas_curv=0.8476 zetas_max=0.0746 zetas_width=0.0186 zetas_t0=0.1853
+Tswitch = 0.1469
